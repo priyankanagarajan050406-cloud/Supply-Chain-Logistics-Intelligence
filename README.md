@@ -1,8 +1,10 @@
 # 📦 Supply Chain & Logistics Intelligence
 
 ## 📌 Project Overview
-<img width="974" height="552" alt="Sales Overview" src="![Uploading Supply Chain Overview.png…]()
-" />
+## 📊 Power BI Dashboard Preview
+
+![Sales Overview](<img width="1222" height="575" alt="Supply Chain Overview" src="https://github.com/user-attachments/assets/6ab23275-8df9-4e38-a4f0-177776e58896" />
+)
 This project focuses on analyzing supply chain operations and logistics performance to understand warehouse efficiency, order distribution, product performance, sales channel contribution, and delivery timelines.
 
 The project follows an end-to-end data analytics workflow using Excel, MySQL, Python, and Power BI to transform raw data into meaningful business insights.
