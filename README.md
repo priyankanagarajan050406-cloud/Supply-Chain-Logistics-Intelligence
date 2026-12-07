@@ -74,6 +74,7 @@ The project follows an end-to-end data analytics workflow using Excel, MySQL, Py
 ### Page 1: Supply Chain Overview
 
 This dashboard provides an overview of business performance, including total revenue, total profit, total orders, quantity sold, profit margin, sales channel contribution, monthly revenue trends, and top-performing products.
+"C:\Users\HP\OneDrive\Pictures\Screenshots\Supply Chain Overview.png"
 
 **Key KPIs:**
 - Total Revenue: 73.04M
