@@ -77,9 +77,6 @@ The project follows an end-to-end data analytics workflow using Excel, MySQL, Py
 This dashboard provides an overview of business performance, including total revenue, total profit, total orders, quantity sold, profit margin, sales channel contribution, monthly revenue trends, and top-performing products.
 <img width="1222" height="575" alt="Supply Chain Overview" src="https://github.com/user-attachments/assets/35d7ddfb-bc2d-4227-a50b-d4d3121f2d1c" />
 
-<img width="974" height="552" alt="Sales Overview" src=""C:\Users\HP\OneDrive\Pictures\Screenshots\Supply Chain Overview.png"" />
-<img width="974" height="552" alt="Sales Overview" src=""C:\Users\HP\OneDrive\Pictures\Screenshots\Warehouse & Delivery Analytics.png"" />
-<img width="974" height="552" alt="Sales Overview" src="C:\Users\HP\OneDrive\Pictures\Screenshots\Warehouse & Delivery Analytics.png" />
 **Key KPIs:**
 - Total Revenue: 73.04M
 - Total Profit: 21.22M
